@@ -1,8 +1,12 @@
 Welcome to the pdfx wiki!
 
-References
+Discussions
 
 * https://news.ycombinator.com/item?id=10452048
+
+Various
+
+* https://en.wikipedia.org/wiki/Digital_object_identifier
 
 (Possibly) Useful Tools / Libraries
 
