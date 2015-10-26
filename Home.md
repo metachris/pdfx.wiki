@@ -4,9 +4,10 @@ References
 
 * https://news.ycombinator.com/item?id=10452048
 
-Useful Tools / Libraries
+(Possibly) Useful Tools / Libraries
 
 * https://github.com/ckreibich/scholar.py (A parser for Google Scholar, written in Python)
 * https://code.google.com/p/pdfmeat/ (PDF MEtadata Acquisition Tool (aka pdftobibtex/pdf2bibtex))
 * https://code.google.com/p/pdfssa4met/ (PDF Structure and Syntactic Analysis for Metadata Extraction and Tagging)
 * https://github.com/CrossRef/pdfextract (A tool and library that can extract various areas of text from a PDF, especially a scholarly article PDF) [ruby]
+* https://github.com/ContentMine/quickscrape [nodejs]
