@@ -10,6 +10,7 @@ Various
 
 (Possibly) Useful Tools / Libraries
 
+* http://blog.matt-swain.com/post/25650072381/a-lightweight-xmp-parser-for-extracting-pdf
 * https://github.com/ckreibich/scholar.py (A parser for Google Scholar, written in Python)
 * https://code.google.com/p/pdfmeat/ (PDF MEtadata Acquisition Tool (aka pdftobibtex/pdf2bibtex))
 * https://code.google.com/p/pdfssa4met/ (PDF Structure and Syntactic Analysis for Metadata Extraction and Tagging)
